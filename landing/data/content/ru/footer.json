@@ -1,0 +1,25 @@
+{
+  "company": {
+    "description": "Профессиональные решения для современного бизнеса. Помогаем строить, расти и добиваться успеха."
+  },
+  "navigation": {
+    "ariaLabel": "Навигация в подвале",
+    "title": "Навигация",
+    "links": [
+      { "label": "О нас", "hash": "#about" },
+      { "label": "Услуги", "hash": "#services" },
+      { "label": "FAQ", "hash": "#faq" },
+      { "label": "Контакты", "hash": "#contact" }
+    ]
+  },
+  "contact": {
+    "title": "Контакты",
+    "address": { "text": "ул. Главная 123, Город, Страна" }
+  },
+  "bottom": {
+    "policies": [
+      { "label": "Политика конфиденциальности", "href": "/privacy-policy" },
+      { "label": "Условия использования", "href": "/terms" }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "badges": ["Trusted", "1000+ Clients"],
+  "title": "Build Your Perfect Landing Page",
+  "subtitle": "A professional template with i18n, A/B testing, analytics, SEO and everything you need to launch fast.",
+  "ctaButton": "Schedule a FREE Consultation",
+  "contacts": {
+    "text": "Or reach us directly",
+    "links": [
+      { "text": "+1-555-000-0000", "href": "tel:+15550000000" },
+      { "text": "WhatsApp", "href": "https://wa.me/15550000000" }
+    ]
+  }
+}

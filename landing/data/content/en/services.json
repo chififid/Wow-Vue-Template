@@ -1,0 +1,18 @@
+{
+  "title": "Our Services",
+  "subtitle": "Everything you need to succeed online",
+  "items": [
+    {
+      "title": "Web Development",
+      "description": "Modern, responsive websites built with the latest technologies for optimal performance."
+    },
+    {
+      "title": "Digital Marketing",
+      "description": "Data-driven strategies to increase your visibility and attract qualified leads."
+    },
+    {
+      "title": "UI/UX Design",
+      "description": "User-centered design that converts visitors into loyal customers."
+    }
+  ]
+}

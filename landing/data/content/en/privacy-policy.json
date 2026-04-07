@@ -1,0 +1,30 @@
+{
+  "title": "Privacy Policy",
+  "lastUpdated": "April 2026",
+  "sections": [
+    {
+      "title": "Information We Collect",
+      "text": "We collect information you provide directly, such as your name, email address, and phone number when you fill out our contact form."
+    },
+    {
+      "title": "How We Use Your Information",
+      "text": "We use the information to respond to your inquiries, provide our services, and improve our website experience."
+    },
+    {
+      "title": "Cookies",
+      "text": "We use cookies to analyze website traffic and optimize your experience. You can control cookies through your browser settings."
+    },
+    {
+      "title": "Third-Party Services",
+      "text": "We use Google Analytics to understand how visitors interact with our website. We use Cloudflare Turnstile for spam protection."
+    },
+    {
+      "title": "Your Rights",
+      "text": "You have the right to access, correct, or delete your personal data. Contact us at the email provided below to exercise your rights."
+    },
+    {
+      "title": "Contact",
+      "text": "For any privacy-related questions, please contact us at hello@example.com."
+    }
+  ]
+}

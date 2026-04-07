@@ -1,0 +1,17 @@
+{
+  "navigation": {
+    "ariaLabel": "Навигация",
+    "links": [
+      { "label": "О нас", "hash": "#about" },
+      { "label": "Услуги", "hash": "#services" },
+      { "label": "FAQ", "hash": "#faq" },
+      { "label": "Контакты", "hash": "#contact" }
+    ],
+    "ctaButton": {
+      "text": "Начать",
+      "hash": "#contact"
+    }
+  },
+  "openMenu": "Открыть меню",
+  "closeMenu": "Закрыть меню"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Landing Template",
+  "short_name": "Landing",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFDFA",
+  "theme_color": "#3780EB"
+}

@@ -1,0 +1,25 @@
+{
+  "company": {
+    "description": "Professional solutions for modern businesses. We help you build, grow and succeed."
+  },
+  "navigation": {
+    "ariaLabel": "Footer navigation",
+    "title": "Quick Links",
+    "links": [
+      { "label": "About", "hash": "#about" },
+      { "label": "Services", "hash": "#services" },
+      { "label": "FAQ", "hash": "#faq" },
+      { "label": "Contact", "hash": "#contact" }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "address": { "text": "123 Main Street, City, Country" }
+  },
+  "bottom": {
+    "policies": [
+      { "label": "Privacy Policy", "href": "/privacy-policy" },
+      { "label": "Terms of Use", "href": "/terms" }
+    ]
+  }
+}

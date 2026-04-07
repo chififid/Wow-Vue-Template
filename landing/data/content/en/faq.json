@@ -1,0 +1,21 @@
+{
+  "title": "Frequently Asked Questions",
+  "items": [
+    {
+      "question": "How long does a project typically take?",
+      "answer": "Most projects are completed within 2-4 weeks, depending on complexity and scope."
+    },
+    {
+      "question": "What technologies do you use?",
+      "answer": "We use modern frameworks like Vue, Nuxt, and TypeScript to build fast, reliable applications."
+    },
+    {
+      "question": "Do you offer ongoing support?",
+      "answer": "Yes, we provide maintenance and support packages to keep your project running smoothly."
+    },
+    {
+      "question": "What is your pricing model?",
+      "answer": "We offer flexible pricing based on project scope. Contact us for a free estimate."
+    }
+  ]
+}

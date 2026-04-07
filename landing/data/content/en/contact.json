@@ -1,0 +1,16 @@
+{
+  "title": "Get in Touch",
+  "description": "Ready to start your project? Fill out the form and we'll get back to you within 24 hours.",
+  "form": {
+    "name": { "label": "Your Name", "placeholder": "John Doe" },
+    "email": { "label": "Email", "placeholder": "john@example.com" },
+    "phone": { "label": "Phone", "placeholder": "+1 555 000 0000" }
+  },
+  "button": { "text": "Send Message" },
+  "consent": {
+    "text": "By submitting, you agree to our",
+    "link": "Privacy Policy"
+  },
+  "formSuccess": "Thank you! We'll be in touch shortly.",
+  "formError": "Something went wrong. Please try again."
+}

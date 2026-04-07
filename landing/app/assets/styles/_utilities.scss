@@ -1,0 +1,16 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.sr-only { @include sr-only; }
+.container { @include container; }
+
+.text-center { text-align: center; }
+.text-muted { color: $color-text-muted; }
+
+.section {
+  padding-block: $spacing-section;
+
+  @include below($bp-md) {
+    padding-block: $spacing-3xl;
+  }
+}

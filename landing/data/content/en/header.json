@@ -1,0 +1,17 @@
+{
+  "navigation": {
+    "ariaLabel": "Main navigation",
+    "links": [
+      { "label": "About", "hash": "#about" },
+      { "label": "Services", "hash": "#services" },
+      { "label": "FAQ", "hash": "#faq" },
+      { "label": "Contact", "hash": "#contact" }
+    ],
+    "ctaButton": {
+      "text": "Get Started",
+      "hash": "#contact"
+    }
+  },
+  "openMenu": "Open menu",
+  "closeMenu": "Close menu"
+}

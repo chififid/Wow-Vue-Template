@@ -1,0 +1,9 @@
+{
+  "title": "About Us",
+  "description": "We are a team of professionals dedicated to delivering exceptional results. With years of experience and a passion for innovation, we help businesses grow and succeed in the digital landscape.",
+  "stats": [
+    { "value": "10+", "label": "Years Experience" },
+    { "value": "500+", "label": "Projects Delivered" },
+    { "value": "99%", "label": "Client Satisfaction" }
+  ]
+}
