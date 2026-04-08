@@ -1,22 +1,15 @@
-@use 'variables' as *;
-@use 'mixins' as *;
-
-body, html {
-  font-family: $font-family-base;
-  font-size: $font-size-base;
-  line-height: $line-height-base;
-  color: $color-text;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-h1 { @include heading($font-size-4xl); }
-h2 { @include heading($font-size-3xl); }
-h3 { @include heading($font-size-2xl); }
-h4 { @include heading($font-size-xl); }
-
-@include below($bp-md) {
-  h1 { font-size: $font-size-3xl; }
-  h2 { font-size: $font-size-2xl; }
-  h3 { font-size: $font-size-xl; }
-}
+// ── Typography ───────────────────────────────────────
+// Define your base typography styles here.
+//
+// Example:
+//   body {
+//     font-family: $font-family-base;
+//     font-size: $font-size-base;
+//     line-height: $line-height-base;
+//     color: $color-text;
+//     -webkit-font-smoothing: antialiased;
+//   }
+//
+//   h1 { font-size: $font-size-4xl; font-weight: 700; }
+//   h2 { font-size: $font-size-3xl; font-weight: 700; }
+//   h3 { font-size: $font-size-2xl; font-weight: 700; }

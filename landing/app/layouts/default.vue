@@ -1,17 +1,16 @@
 <template>
   <div class="page">
-    <SharedTheHeader />
-    <div class="content">
+    <!-- Add your header component here, e.g. <SharedTheHeader /> -->
+    <main>
       <slot />
-    </div>
-    <SharedTheFooter />
-    <SharedTheCookieBanner />
+    </main>
+    <!-- Add your footer component here, e.g. <SharedTheFooter /> -->
+    <!-- Add your cookie banner here, e.g. <SharedTheCookieBanner /> -->
   </div>
 </template>
 
 <style lang="scss" scoped>
 .page {
-  background: $color-bg;
   min-height: 100vh;
 }
 </style>

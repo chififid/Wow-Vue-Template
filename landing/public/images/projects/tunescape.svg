@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#E8E8E8"/>
+  <text x="400" y="250" text-anchor="middle" dominant-baseline="middle" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="600" fill="#999">TuneScape</text>
+</svg>

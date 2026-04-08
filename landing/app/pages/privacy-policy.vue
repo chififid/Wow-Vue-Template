@@ -29,46 +29,5 @@ setSeoMeta()
 </template>
 
 <style lang="scss" scoped>
-.policy {
-  padding-top: $spacing-3xl;
-
-  &__inner {
-    @include container;
-    max-width: 800px;
-  }
-
-  &__date {
-    color: $color-text-light;
-    font-size: $font-size-sm;
-    margin-top: $spacing-sm;
-    margin-bottom: $spacing-2xl;
-  }
-
-  &__section {
-    margin-bottom: $spacing-xl;
-
-    h2 {
-      font-size: $font-size-lg;
-      margin-bottom: $spacing-sm;
-      text-align: left;
-    }
-
-    p {
-      color: $color-text-muted;
-      line-height: $line-height-relaxed;
-    }
-  }
-
-  &__back {
-    display: inline-block;
-    margin-top: $spacing-2xl;
-    color: $color-primary;
-    font-weight: 500;
-    @include focus-visible;
-
-    &:hover {
-      text-decoration: underline;
-    }
-  }
-}
+// Add your policy page styles here
 </style>

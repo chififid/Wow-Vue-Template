@@ -1,0 +1,39 @@
+{
+  "sectionLabel": "Selected projects",
+  "title": "Our work speak for itself.",
+  "subtitle": "An all-in-one solution\u2014everything you need to bring your vision to life, from start to finish.",
+  "items": [
+    {
+      "title": "TuneScape",
+      "description": "A platform for music creators and listeners, designed with intuitive navigation and engaging, interactive features.",
+      "category": "Mobile Application",
+      "vertical": "B2C",
+      "industry": "Entertainment",
+      "image": "/images/projects/tunescape.svg"
+    },
+    {
+      "title": "Alexfolio",
+      "description": "A sleek, flexible portfolio template for digital designers, featuring a bold homepage, dynamic galleries, and sections for case studies, about, and contact info.",
+      "category": "Mobile Application",
+      "vertical": "B2C",
+      "industry": "Health",
+      "image": "/images/projects/alexfolio.svg"
+    },
+    {
+      "title": "First Citizens Dashboard",
+      "description": "We designed a clean, user-friendly banking dashboard that streamlines account management, transaction tracking, and financial insights.",
+      "category": "Branding",
+      "vertical": "B2C",
+      "industry": "Entertainment",
+      "image": "/images/projects/first-citizens.svg"
+    },
+    {
+      "title": "Nexa Tech",
+      "description": "A sleek, flexible portfolio template for digital designers, featuring a bold homepage, dynamic galleries, and sections for case studies, about, and contact info.",
+      "category": "Mobile Application",
+      "vertical": "B2C",
+      "industry": "Entertainment",
+      "image": "/images/projects/nexa-tech.svg"
+    }
+  ]
+}

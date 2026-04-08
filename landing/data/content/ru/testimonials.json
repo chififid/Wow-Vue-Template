@@ -1,0 +1,20 @@
+{
+  "title": "Testimonials",
+  "subtitle": "Trusted by teams who expect more.",
+  "badge": "+50 startups",
+  "badgeLabel": "Trusted by industry leaders",
+  "items": [
+    {
+      "quote": "Their creativity and problem-solving skills added immense value to our project, transforming complex challenges into innovative solutions.",
+      "name": "Tom D",
+      "role": "CEO and Founder",
+      "company": "Circle"
+    },
+    {
+      "quote": "Their creativity and problem-solving skills added immense value to our project, transforming complex challenges into innovative solutions.",
+      "name": "Nina Jones",
+      "role": "CEO and Founder",
+      "company": "Juju"
+    }
+  ]
+}

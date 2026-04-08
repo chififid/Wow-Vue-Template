@@ -1,4 +1,8 @@
-@use 'variables' as *;
+// ── Global Styles ────────────────────────────────────
+// Entry point for global CSS. Variables and mixins are
+// auto-imported into every component via nuxt.config.ts —
+// no need to @use them here unless you need them in this file.
+
 @use 'reset';
 @use 'typography';
 @use 'animations';
@@ -12,15 +16,7 @@ html {
   scroll-behavior: smooth;
 }
 
-body {
-  background: $color-bg;
-  overflow-x: hidden;
-}
-
-:focus-visible {
-  outline: 2px solid $color-primary;
-  outline-offset: 2px;
-}
+// Add global base styles here (body background, overflow, etc.)
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

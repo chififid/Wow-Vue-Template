@@ -1,0 +1,37 @@
+{
+  "sectionLabel": "Process",
+  "title": "From concept to execution.",
+  "subtitle": "Our four-step process keeps you informed and involved at every stage, ensuring the final result meets your goals and resonates with your audience.",
+  "phases": [
+    {
+      "number": "01",
+      "name": "Discovery",
+      "duration": "3-5 days",
+      "steps": [
+        { "title": "Consultation", "description": "Engage in discussions to explore your needs, target audience, and overall objectives." },
+        { "title": "Research", "description": "Conduct thorough research to analyze market trends, user behavior, and competitor offerings for deeper insights." },
+        { "title": "Define Objectives", "description": "Set clear project goals, deliverables, and timelines to create a structured approach." }
+      ]
+    },
+    {
+      "number": "02",
+      "name": "Concept Development",
+      "duration": "1 week",
+      "steps": [
+        { "title": "Ideation", "description": "Brainstorm various design solutions to capture the essence of your brand." },
+        { "title": "Sketching and Prototyping", "description": "Conduct thorough research to analyze market trends, user behavior, and competitor offerings for deeper insights." },
+        { "title": "Feedback Loop", "description": "Share concepts for your input, refining ideas based on your thoughts and preferences." }
+      ]
+    },
+    {
+      "number": "03",
+      "name": "Execution",
+      "duration": "4-6 days",
+      "steps": [
+        { "title": "Final Design", "description": "Engage in discussions to explore your needs, target audience, and overall objectives." },
+        { "title": "Style Guide", "description": "Create a style guide that outlines colors, typography, and visual elements for cohesive branding." },
+        { "title": "Handoff", "description": "Prepare all assets and documentation needed for production or development." }
+      ]
+    }
+  ]
+}

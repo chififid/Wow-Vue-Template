@@ -1,0 +1,49 @@
+{
+  "sectionLabel": "Pricing",
+  "title": "Flexible pricing.",
+  "includedTitle": "Included in all packages",
+  "includedFeatures": [
+    "Landing pages",
+    "Framer development",
+    "Brand websites",
+    "Pitch decks",
+    "Complex websites",
+    "Brand guidelines"
+  ],
+  "tiers": [
+    {
+      "name": "Basic Subscription",
+      "price": "$4,200",
+      "billing": "/Month",
+      "features": [
+        "1 request at a time",
+        "Pause or cancel anytime",
+        "Average 48 hours delivery",
+        "Delivered fast"
+      ],
+      "ctaText": "Get started",
+      "ctaHref": "https://stripe.com"
+    },
+    {
+      "name": "Pro Subscription",
+      "price": "$7,600",
+      "billing": "/Month",
+      "features": [
+        "Up to 2 requests at a time",
+        "Pause or cancel anytime",
+        "Average 48 hours delivery",
+        "Delivered fast"
+      ],
+      "ctaText": "Get started",
+      "ctaHref": "https://stripe.com"
+    }
+  ],
+  "collaboration": {
+    "title": "Hey there!",
+    "description": "If you'd like to chat or collaborate on a one-off project, feel free to schedule a call or drop us a message\u2014we'd love to hear from you!",
+    "bookCallText": "Book a call",
+    "bookCallHref": "https://cal.com",
+    "writeText": "Write to us",
+    "writeHref": "mailto:hello@tomdavidov.com"
+  }
+}
